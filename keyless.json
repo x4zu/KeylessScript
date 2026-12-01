@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27T17:36:15.108Z",
+  "updatedAt": "2026-12-01T16:55:18.487Z",
   "games": [
+    {
+      "id": "snipe-for-animals",
+      "name": "Snipe For Animals",
+      "placeId": 134649509355224,
+      "universeId": 10776692342,
+      "creatorId": 943135088,
+      "version": "1.0.0",
+      "updated": "2026-12-01T16:55:18.487Z",
+      "enabled": true,
+      "scriptSha": "21688b75836b4f0ead7ec4b7cc39e45004fb8a6a",
+      "scriptSize": 98,
+      "imageSha": "d4d692a77cc4439f43050ac7a6d5c138ce713c9b"
+    },
     {
       "id": "100-miles-down-the-river",
       "name": "100 Miles Down the River",
