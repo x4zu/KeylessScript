@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T16:55:18.487Z",
+  "updatedAt": "2026-12-03T16:31:01.931Z",
   "games": [
+    {
+      "id": "upd-highway-racing",
+      "name": "[UPD] Highway Racing 🚗",
+      "placeId": 134426802645223,
+      "universeId": 9747855189,
+      "creatorId": 1091998987,
+      "version": "1.0.0",
+      "updated": "2026-12-03T16:31:01.930Z",
+      "enabled": true,
+      "scriptSha": "3ebb961f037920253c7a4d4f8f29d640340a29df",
+      "scriptSize": 251670,
+      "imageSha": "a8decfed21f9fa822f8538d4e8ea3ed46e102b6b"
+    },
     {
       "id": "snipe-for-animals",
       "name": "Snipe For Animals",
