@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T16:31:37.817Z",
+  "updatedAt": "2026-12-04T16:38:35.090Z",
   "games": [
     {
       "id": "upd-highway-racing",
@@ -21,11 +21,11 @@
       "placeId": 134649509355224,
       "universeId": 10776692342,
       "creatorId": 943135088,
-      "version": "1.0.1",
-      "updated": "2026-12-03T16:31:37.816Z",
+      "version": "1.0.2",
+      "updated": "2026-12-04T16:38:35.090Z",
       "enabled": true,
-      "scriptSha": "f0f1f86b5f1bc1798fdc64feed3186b92af1b961",
-      "scriptSize": 428329,
+      "scriptSha": "0240dccea1f5f932fb13ba0cf0060b904db9ece8",
+      "scriptSize": 956689,
       "imageSha": "d4d692a77cc4439f43050ac7a6d5c138ce713c9b"
     },
     {
