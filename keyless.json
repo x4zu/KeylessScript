@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T06:15:23.308Z",
+  "updatedAt": "2026-12-05T07:46:56.841Z",
   "games": [
+    {
+      "id": "chessblox-update-2",
+      "name": "ChessBlox [UPDATE 2]",
+      "placeId": 80635699394381,
+      "universeId": 10778230069,
+      "creatorId": 636215702,
+      "version": "1.0.0",
+      "updated": "2026-12-05T07:46:56.840Z",
+      "enabled": true,
+      "scriptSha": "ac9e438af53b9d4061ae1745965bc52ba864e096",
+      "scriptSize": 242802,
+      "imageSha": "bfb36ea5df1061716647c2ba077a5cd1e9f4b9da"
+    },
     {
       "id": "upd-rojek-simulator",
       "name": "[UPD] Rojek Simulator 🛵",
