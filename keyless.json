@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T04:09:01.331Z",
+  "updatedAt": "2026-12-05T05:32:35.432Z",
   "games": [
+    {
+      "id": "upd-rojek-simulator",
+      "name": "[UPD] Rojek Simulator 🛵",
+      "placeId": 132183479688792,
+      "universeId": 10773797495,
+      "creatorId": 64775210,
+      "version": "1.0.0",
+      "updated": "2026-12-05T05:32:35.430Z",
+      "enabled": true,
+      "scriptSha": "5e53998069f40d755095ae73355855bfc231a6f6",
+      "scriptSize": 1285371,
+      "imageSha": "61f463249fa464d5d45d9f4a51c55884d822651d"
+    },
     {
       "id": "blox-fruits",
       "name": "Blox Fruits",
