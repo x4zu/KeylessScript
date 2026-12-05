@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T16:38:35.090Z",
+  "updatedAt": "2026-12-05T04:09:01.331Z",
   "games": [
+    {
+      "id": "blox-fruits",
+      "name": "Blox Fruits",
+      "placeId": 2753915549,
+      "universeId": 994732206,
+      "creatorId": 4372130,
+      "version": "1.0.0",
+      "updated": "2026-12-05T04:09:01.327Z",
+      "enabled": true,
+      "scriptSha": "6b1946938588e150b0d8f7bf3c0e872c1b39ee9f",
+      "scriptSize": 2723908,
+      "imageSha": "0281ce248ab30adf5cb812b66c69db513734c266"
+    },
     {
       "id": "upd-highway-racing",
       "name": "[UPD] Highway Racing 🚗",
