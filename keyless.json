@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T07:51:33.240Z",
+  "updatedAt": "2026-12-05T11:57:40.062Z",
   "games": [
     {
       "id": "chessblox-update-2",
@@ -21,11 +21,11 @@
       "placeId": 132183479688792,
       "universeId": 10773797495,
       "creatorId": 64775210,
-      "version": "1.0.3",
-      "updated": "2026-12-05T06:15:23.307Z",
+      "version": "1.0.4",
+      "updated": "2026-12-05T11:57:40.062Z",
       "enabled": true,
-      "scriptSha": "36b918fce060779a3d1dbae10b678b7f6d452236",
-      "scriptSize": 359856,
+      "scriptSha": "56fcfe28a0003eb2d52e790019f79806c7cc3af1",
+      "scriptSize": 390131,
       "imageSha": "61f463249fa464d5d45d9f4a51c55884d822651d"
     },
     {
