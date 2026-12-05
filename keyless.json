@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T05:39:31.036Z",
+  "updatedAt": "2026-12-05T06:03:13.864Z",
   "games": [
     {
       "id": "upd-rojek-simulator",
@@ -8,11 +8,11 @@
       "placeId": 132183479688792,
       "universeId": 10773797495,
       "creatorId": 64775210,
-      "version": "1.0.1",
-      "updated": "2026-12-05T05:39:31.036Z",
+      "version": "1.0.2",
+      "updated": "2026-12-05T06:03:13.864Z",
       "enabled": true,
-      "scriptSha": "ae9fb2c6fbf2d9dfe3493ebee05335bfd9d81b30",
-      "scriptSize": 320396,
+      "scriptSha": "09e67da9cea2003c76d410bb8c09d4d3203665b6",
+      "scriptSize": 344827,
       "imageSha": "61f463249fa464d5d45d9f4a51c55884d822651d"
     },
     {
