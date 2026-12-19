@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T14:39:22.063Z",
+  "updatedAt": "2026-12-19T14:41:36.299Z",
   "games": [
+    {
+      "id": "release-reverse-tower-defense",
+      "name": "[RELEASE] Reverse Tower Defense",
+      "placeId": 97517793711454,
+      "universeId": 10780237328,
+      "creatorId": 14061029,
+      "version": "1.0.0",
+      "updated": "2026-12-19T14:41:36.298Z",
+      "enabled": true,
+      "scriptSha": "619aa56be44db9230d2426f70b321f768311ce12",
+      "scriptSize": 239614,
+      "imageSha": "4bc5b45ee93f8b3285f66ec4d151f8014063dafc"
+    },
     {
       "id": "chessblox-update-2",
       "name": "ChessBlox [UPDATE 2]",
