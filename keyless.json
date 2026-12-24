@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T01:06:16.571Z",
+  "updatedAt": "2026-12-24T10:23:40.806Z",
   "games": [
     {
       "id": "release-reverse-tower-defense",
@@ -112,11 +112,11 @@
       "placeId": 93757714688020,
       "universeId": 10774900720,
       "creatorId": 251610025,
-      "version": "1.0.5",
-      "updated": "2026-12-05T16:54:35.190Z",
+      "version": "1.0.6",
+      "updated": "2026-12-24T10:23:40.806Z",
       "enabled": false,
-      "scriptSha": "f3aca7ec9dedc9bb5772432c0e65b207db91674f",
-      "scriptSize": 690998,
+      "scriptSha": "02cbf682ccb0030114c2aeca39c5443bd3c9fafe",
+      "scriptSize": 609538,
       "imageSha": "9207192826618f022179953341503fcd03ef670f"
     },
     {
